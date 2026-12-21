@@ -5,7 +5,7 @@ from flask import Flask
 
 server = Flask('')
 
-@app.route('/')
+@server.route('/')
 def home():
     return "Bot is alive!"
 
